@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color:white;
+    width: 300px;
+    margin: 50px;
+    border: 5px solid #9b5876;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-img {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding: 20px;
+    box-sizing: content-box;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color:black;
+    margin: 10px 20px;
+    padding: 0;
+}
+
+.description {
+    color: #666;
+    line-height: 1.5;
+    margin: 0;
+    padding: 20px;
+}
